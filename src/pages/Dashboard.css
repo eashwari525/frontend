@@ -1,0 +1,91 @@
+.dashboard-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #e0f7ff, #ffffff);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2, h3 {
+  text-align: center;
+  color: #1a73e8;
+}
+
+select, input[type="date"] {
+  padding: 8px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #00b0ff;
+}
+
+button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: #1a73e8;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background-color: #00b0ff;
+}
+
+.logout-btn {
+  float: right;
+  background-color: #ff4d4d;
+}
+
+.logout-btn:hover {
+  background-color: #ff0000;
+}
+
+.booking-section {
+  margin-top: 40px;
+  text-align: center;
+}
+.profile-section, .sessions-section {
+  margin-top: 30px;
+  padding: 15px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffffff, #e0f7ff);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.profile-section input, .profile-section textarea {
+  width: 80%;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 8px;
+  border: 1px solid #00b0ff;
+}
+
+.sessions-section table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sessions-section th, .sessions-section td {
+  padding: 8px;
+  border: 1px solid #00b0ff;
+  text-align: center;
+}
+
+.sessions-section button {
+  margin: 2px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: none;
+  background-color: #1a73e8;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.sessions-section button:hover {
+  background-color: #00b0ff;
+}
